@@ -1,5 +1,4 @@
-# Hi there 👋 I'm Jakub and would like to present my github account. You will find here private ML experiments/some of sources I learn from/completed courses.
-
+# Hi there 👋 I'm Jakub 
 ### 🖋️ Languages:
 
 [![Python](https://img.shields.io/badge/Python-blue?style=flat&logo=python&logoColor=white)](https://docs.python.org/3/tutorial/index.html#the-python-tutorial)
