@@ -1,38 +1,60 @@
-# Hi there 👋 I'm Jakub 
-### 🖋️ Languages:
+# Jakub Meixner
 
-[![Python](https://img.shields.io/badge/Python-blue?style=flat&logo=python&logoColor=white)](https://docs.python.org/3/tutorial/index.html#the-python-tutorial)
-*([The Python Tutorial – Python Documentation](https://docs.python.org/3/tutorial/index.html#the-python-tutorial))*
-![Bash](https://img.shields.io/badge/Bash-black?style=flat&logo=gnubash&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+**Machine learning engineer and researcher · Multimodal LLMs and inference**
 
----
+I work on multimodal LLM fine-tuning, evaluation, and efficient model serving. My experience includes multi-GPU experiments and inference optimization with vLLM and llama.cpp, including batching and KV caching.
 
-### 🚀 Tools and Frameworks:
+Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/jmeixner/) · [ORCID](https://orcid.org/0009-0009-5293-8731)
 
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat&logo=anaconda&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Qiskit](https://img.shields.io/badge/Qiskit-532C7D?style=flat&logo=qiskit&logoColor=white) ![Vim](https://img.shields.io/badge/Vim-019733?style=flat&logo=vim&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![Wolfram Mathematica](https://img.shields.io/badge/Wolfram%20Mathematica-DD1100?style=flat&logo=wolfram&logoColor=white) ![TensorBoard](https://img.shields.io/badge/TensorBoard-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Weights & Biases](https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=flat&logo=wandb&logoColor=black) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=github&logoColor=white)
+## Core tech stack
 
----
+| Area | Technologies |
+| --- | --- |
+| Programming and querying | Python, SQL, Bash |
+| Data and scientific computing | pandas, NumPy, SciPy |
+| Machine learning libraries | PyTorch, scikit-learn, Hugging Face Transformers and Datasets |
+| Quantum computing | Qiskit |
+| Environments and collaboration | conda, Git, GitHub |
+| APIs and containers | FastAPI, Docker, Docker Compose |
 
-### Areas of Expertise:
+## Past job experience
 
-- **Git**
-- **CI/CD**
-- **Docker & Kubernetes**
-- **HPC**
-- **Data Enginering**
-- **Data Analysis**
-- **Data Visualization**
-- **Generative Machine Learning**
-- **Computer Vision**
-- **Machine Learning Experiment Tracking**: Proficiency in TensorBoard and Weights & Biases (W&B)
-- **SQL**: MongoDB, MySQL, PostgreSQL
----
+- **Samsung R&D Institute Poland · Machine Learning Engineer / Researcher · 2026.** Multimodal LLM fine-tuning and evaluation, inference optimization, and containerized FastAPI services.
+- **MagTop · Computer vision research · Jan 2025–Feb 2026.** Built training and validation pipelines for custom datasets and profiled CPU/GPU workloads.
+- **IDEAS NCBR · Machine learning research · Sep 2023–Mar 2025.** Worked on diffusion models, computer-vision benchmarking, and foundation models for physics on cloud and HPC systems.
+- **Institute of Molecular Physics, Polish Academy of Sciences · Data Science Intern · Mar 2022–Mar 2024.** Analyzed experimental materials data and built regression models for transistor candidate design.
 
-### Certificates:
+## Research
 
-- **IBM AI Engineer Professional Cerificate**
-- **Google Data Structures in Python**
-- **Packt: Data Structures and Algorithms: The Complete Masterclass**
-- **Packt: Git and GitHub Complete Master Class Specialization**
+Selected publications · [Google Scholar](https://scholar.google.com/citations?user=yWLO4WMAAAAJ)
+
+| Name | Year | Citations |
+| --- | ---: | ---: |
+| [Neural Estimation of Crystallographic Orientation from Rotating-Substrate RHEED with Limited Training Data: Application to CdTe Thin Films](https://doi.org/10.1021/acsami.6c15520) | 2026 | 1 (preprint) |
+| [Beyond Blur: A Fluid Perspective on Generative Diffusion Models](https://openaccess.thecvf.com/content/ICCV2025/papers/Gruszczynski_Beyond_Blur_A_Fluid_Perspective_on_Generative_Diffusion_Models_ICCV_2025_paper.pdf) | 2025 | 5 (preprint) |
+| [Magnetic properties and structural phase transition in ultrathin fcc Fe(111) and bcc Fe(111) films: First-principles study](https://doi.org/10.1016/j.jmmm.2023.171597) | 2024 | 9 (preprint) |
+| [Structural and Magnetic Properties of Ultrathin Films Calculated from First-Principles](https://doi.org/10.1109/INTERMAGShortPapers61879.2024.10576826) | 2024 | 1 |
+
+*Years refer to the linked publications. Citation counts come from a Google Scholar snapshot, with preprint entries marked above.*
+
+## AI and LLM tech stack
+
+| Area | Tools and methods | Use and context |
+| --- | --- | --- |
+| Multimodal fine-tuning and evaluation | NVIDIA multi-GPU systems | Fine-tuned multimodal models and used vision-language models as judges in a past role. |
+| LLM serving | vLLM, llama.cpp | Worked on inference engine migration, batching, and KV caching in a past role. |
+| Vision-language prototypes | Google Gemini, Meta SAM 3 | Image question answering and prompt-based segmentation in the [VisSegBud team backend](https://github.com/ReadHegel/warsaw-ai-hackathon/blob/master/src/API/app.py?plain=1). |
+| Document extraction | PyMuPDF, Tesseract, Mistral Small 3.2 24B Instruct, JSON Schema | [PDF Parsoinator](https://github.com/JakubMeixner/PDF-Parsoinator#readme) combines local OCR and extraction rules with a hosted model fallback and validates the resulting JSON. |
+| Extraction evaluation | Field micro-F1, exact JSON matching | Compared extracted fields and complete records with reference outputs using the [PDF Parsoinator evaluator](https://github.com/JakubMeixner/PDF-Parsoinator/blob/main/evaluate.py?plain=1). |
+| Translation evaluation | COMET, SacreBLEU | Scored translation outputs with COMET, BLEU, and chrF in a [workshop notebook](https://github.com/JakubMeixner/Allegro-tutorial-machine-translation/blob/main/tutorial_multislav.ipynb?short_path=0). |
+| Experiment tracking | Weights & Biases | ML experiment tracking. |
+
+## Hackathon projects
+
+- **PDF Parsoinator · HackNation 2026.** A Python pipeline that turns Polish procurement PDFs into validated JSON using OCR, extraction rules, and a Mistral fallback. A recorded hybrid run scored **95.54% field micro-F1 on 210 labeled public PDFs** against the published references. [Code](https://github.com/JakubMeixner/PDF-Parsoinator) · [Browser demo with local OCR and rules](https://jakubmeixner.github.io/PDF-Parsoinator/) · [Benchmark](https://github.com/JakubMeixner/PDF-Parsoinator/blob/main/benchmarks/azure-226-live.json)
+- **VisSegBud · November 2025.** Our team combined Gemini 3 Pro and SAM 3 to answer questions about construction-site imagery and segment objects. **2nd place, AI Clearing track, Warsaw.AI Hackathon 2025.** [Team repository](https://github.com/ReadHegel/warsaw-ai-hackathon) · [Organizer results](https://hackathon.warsaw.ai/wyniki-hackathonu-2025/)
+
+## Coursera certificates
+
+- **IBM · [Deep Learning with PyTorch](https://www.coursera.org/account/accomplishments/verify/8EA64JJOV9XW)** · July 2025
+- **IBM · [Deep Learning with Keras and Tensorflow](https://www.coursera.org/account/accomplishments/verify/FJRLUPHQISR0)** · July 2025
